@@ -1,4 +1,4 @@
-import { FormEvent } from 'react';
+import type { FormEvent } from 'react';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 
 export default function Contact() {
